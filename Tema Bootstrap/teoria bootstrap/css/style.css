@@ -1,0 +1,24 @@
+.red{
+    background-color: red;
+    height: 100%;
+}
+.green{
+    background-color: green;
+    height: 100%;
+}
+.yellow{
+    background-color: yellow;
+    height: 100%;
+}
+.orange{
+    background-color: orange;
+    height: 100%;
+}
+.general{
+    height: 100vh;
+}
+
+.fila{
+    background-color: brown;
+    height: 100px;
+}
