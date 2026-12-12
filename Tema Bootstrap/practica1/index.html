@@ -11,13 +11,13 @@
 
 <body>
     <div class="container-fluid">
-        <div class="row header d-flex justify-content-between">
-            <div class="col-1 d-flex">
+        <div class="row header d-flex justify-content-around align-items-center">
+            <div class="col-1 d-flex logo">
                 <img src="images/logo.png" class="img-fluid" alt="logo">
             </div>
-            <div class="col">
+            <div class="col-auto d-flex">
                 <!-- Barra de navegación sacada de la página de bootstrap (apartado navbar) -->
-                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <nav class="navbar navbar-expand-lg">
                     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                         <div class="navbar-nav">
                             <a class="nav-link" href="#">Home</a>
@@ -25,11 +25,258 @@
                             <a class="nav-link" href="#">Summary</a>
                             <a class="nav-link" href="#">Takeaways</a>
                             <a class="nav-link" href="#">Subscribe</a>
+                            <a class="svg-container nav-link" href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-facebook"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
+                                </svg>
+                            </a>
+                            <a class="svg-container nav-link href=" #">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-twitter"
+                                    viewBox="0 0 16 16">
+                                    <path
+                                        d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15" />
+                                </svg>
+                            </a>
                         </div>
                     </div>
                 </nav>
             </div>
         </div>
+        <div class="row hero">
+            <div class="row justify-content-center mt-5">
+                <h1 class="display-2 col-8 text-center">Explore Our Training and Seminar Videos</h1>
+            </div>
+            <div class="row justify-content-center">
+                <p class="lead t-w col-6 text-center">Whether you're a beginner or experienced professional, our
+                    diverse,
+                    top-notch content is tailored to help you enhance your skills or expand your knowledge.</p>
+            </div>
+            <div class="row justify-content-center mb-5">
+                <button type="button" class="btn btn-warning col-1">Register</button>
+                <button type="button" class="btn btn-outline-light col-1">Discover</button>
+            </div>
+            <div class="row">
+                <div class="text-center">
+                    <img src="images/header-slide-1.jpg" class="rounded header-img" alt="no encontrado">
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center p-5 formulario">
+            <div class="col-4">
+                <div class="row">
+                    <h3>Unlock Your Potential with Engaging Content</h3>
+                </div>
+                <div class="row">
+                    <p class="lead side-form">The extensive range of training and seminars is designed to equip you with
+                        valuable insights and practical skills.</p>
+                </div>
+                <div class="row">
+                    <ul>
+                        <li class="lead side-form"><strong>Gain Expertise: </strong>Explicabo commodi ratione aspernatur
+                            architecto error, delectus, vero enim corrupti officiis quaerat ab culpa. Soluta, sint!</li>
+                    </ul>
+                </div>
+                <div class="row">
+                    <ul>
+                        <li class="lead side-form"><strong>Gain Expertise: </strong>Explicabo commodi ratione aspernatur
+                            architecto error, delectus, vero enim corrupti officiis quaerat ab culpa. Soluta, sint!</li>
+                    </ul>
+                </div>
+                <div class="row">
+                    <ul>
+                        <li class="lead side-form"><strong>Gain Expertise: </strong>Explicabo commodi ratione aspernatur
+                            architecto error, delectus, vero enim corrupti officiis quaerat ab culpa. Soluta, sint!</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-4 align-items-center d-flex">
+                <form class="form">
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                            placeholder="Enter name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" id="exampleInputPassword1" placeholder="Enter email">
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="exampleInputPassword1"
+                            placeholder="Enter phone number">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">I agree to the terms and conditions.</label>
+                    </div>
+                    <button type="submit" class="btn btn-outline-secondary form-submit">Register</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="row justify-content-center p-5">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-4 img-instructor">
+                    <img src="images/instructor.jpg" alt="">
+                </div>
+                <div class="col-4">
+                    <div class="row">
+                        <h3 class="mb-3">Enhance Your Skills with Engaging Training Videos</h3>
+                    </div>
+                    <div class="row">
+                        <p class="lead fw-light">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem,
+                            reprehenderit dolore nihil corporis eos molestias fuga esse quis a ut excepturi, reiciendis
+                            voluptas molestiae tenetur modi possimus est cumque doloremque.</p>
+                        <p class="lead fw-light">Exercitationem, reprehenderit dolore nihil corporis eos molestias fuga esse quis
+                            a ut excepturi, reiciendis voluptas molestiae tenetur modi possimus est cumque doloremque.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <div class="col-5">
+                    <div class="row">
+                        <h2 class="text-center">Unlock Your Potential with Engaging Training Videos</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <div class="col-4">
+                    <div>
+                        <div class="card-body row">
+                            <h2 class="col-1 number text-center">1</h2>
+                            <div class="col">
+                                <h3 class="card-title mb-3">Special title treatment</h3>
+                                <p class="card-text fw-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
+                                    dolore sed cumque debitis numquam eos doloremque aut consequuntur illum quod dolorem
+                                    mollitia iusto dolorum dolores, harum commodi officiis consequatur reprehenderit!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div>
+                        <div class="card-body row">
+                            <h2 class="col-1 number text-center">2</h2>
+                            <div class="col">
+                                <h3 class="card-title mb-3">Special title treatment</h3>
+                                <p class="card-text fw-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
+                                    dolore sed cumque debitis numquam eos doloremque aut consequuntur illum quod dolorem
+                                    mollitia iusto dolorum dolores, harum commodi officiis consequatur reprehenderit!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <div class="col-4">
+                    <div>
+                        <div class="card-body row">
+                            <h2 class="col-1 number text-center">3</h2>
+                            <div class="col">
+                                <h3 class="card-title mb-3">Special title treatment</h3>
+                                <p class="card-text fw-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
+                                    dolore sed cumque debitis numquam eos doloremque aut consequuntur illum quod dolorem
+                                    mollitia iusto dolorum dolores, harum commodi officiis consequatur reprehenderit!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div>
+                        <div class="card-body row">
+                            <h2 class="col-1 number text-center">4</h2>
+                            <div class="col">
+                                <h3 class="card-title mb-3">Special title treatment</h3>
+                                <p class="card-text fw-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
+                                    dolore sed cumque debitis numquam eos doloremque aut consequuntur illum quod dolorem
+                                    mollitia iusto dolorum dolores, harum commodi officiis consequatur reprehenderit!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <div class="col-4">
+                    <div>
+                        <div class="card-body row">
+                            <h2 class="col-1 number text-center">5</h2>
+                            <div class="col">
+                                <h3 class="card-title mb-3">Special title treatment</h3>
+                                <p class="card-text fw-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
+                                    dolore sed cumque debitis numquam eos doloremque aut consequuntur illum quod dolorem
+                                    mollitia iusto dolorum dolores, harum commodi officiis consequatur reprehenderit!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div>
+                        <div class="card-body row">
+                            <h2 class="col-1 number text-center">6</h2>
+                            <div class="col">
+                                <h3 class="card-title mb-3">Special title treatment</h3>
+                                <p class="card-text fw-light">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus
+                                    dolore sed cumque debitis numquam eos doloremque aut consequuntur illum quod dolorem
+                                    mollitia iusto dolorum dolores, harum commodi officiis consequatur reprehenderit!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <h2 class="col-2">Course Summary</h2>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <div class="col-8 contenedor-list-group d-flex justify-content-center">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-5">
+                            <h4 class="fw-bold">1. Competitive Training</h4>
+                            <p class="fw-light">Facilis asperiores facere ipsumsaepe. Quibusdam impedit obcaecati iure ut, quos quaerat
+                                maiores sit nobis, tempore delectus
+                                aliquam eaque voluptate accusamus sequi.</p>
+                        </li>
+                        <li class="list-group-item p-5">
+                            <h4 class="fw-bold">2. Competitive Training</h4>
+                            <p class="fw-light">Facilis asperiores facere ipsumsaepe. Quibusdam impedit obcaecati iure ut, quos quaerat
+                                maiores sit nobis, tempore delectus
+                                aliquam eaque voluptate accusamus sequi.</p>
+                        </li>
+                        <li class="list-group-item p-5">
+                            <h4 class="fw-bold">3. Competitive Training</h4>
+                            <p class="fw-light">Facilis asperiores facere ipsumsaepe. Quibusdam impedit obcaecati iure ut, quos quaerat
+                                maiores sit nobis, tempore delectus
+                                aliquam eaque voluptate accusamus sequi.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row justify-content-center align-items-center mt-5">
+                <div class="col-4 img-instructor">
+                    <img src="images/audience.jpg" alt="">
+                </div>
+                <div class="col-4">
+                    <div class="row">
+                        <h3>Enhance Your Skills with Engaging Training Videos</h3>
+                    </div>
+                    <div class="row">
+                        <p class="lead">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem,
+                            reprehenderit dolore nihil corporis eos molestias fuga esse quis a ut excepturi, reiciendis
+                            voluptas molestiae tenetur modi possimus est cumque doloremque.</p>
+                        <p class="lead">Exercitationem, reprehenderit dolore nihil corporis eos molestias fuga esse quis
+                            a ut excepturi, reiciendis voluptas molestiae tenetur modi possimus est cumque doloremque.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
     </div>
 
     <script src="js/bootstrap.bundle.min.js"></script>
