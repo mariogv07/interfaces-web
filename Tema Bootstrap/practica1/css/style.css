@@ -42,7 +42,7 @@ body{
 }
 
 .hero{
-    height: 90vh;
+    height: fit-content;
     background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('../images/header-background.jpg');
 }
 h1{
