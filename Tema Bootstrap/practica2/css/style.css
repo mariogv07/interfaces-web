@@ -1,0 +1,47 @@
+.azul-oscuro{
+    color: #191e47;
+}
+.azul-claro{
+    color: #4555d2;
+}
+.rosa{
+    color: #cc2a73;
+}
+.container-gris{
+    background-color: #f9fafe;
+    /* background-color: aqua; */
+}
+
+.container-logo{
+    width: 125px;
+    height: auto;
+    img{
+        width: 100%;
+        height: auto;
+    }
+}
+.btn{
+    border-radius: 30px;
+}
+
+.hero{
+    height: auto;
+}
+.title{
+    font-size: 4rem;
+    span{
+        color: #4555d2;
+    }
+}
+.hero-img-container{
+    height: auto;
+    img{
+        height: auto;
+        width: 100%;
+    }
+}
+
+.bi-check-lg{
+    height: auto;
+    width: 35px;
+}
