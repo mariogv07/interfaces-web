@@ -45,3 +45,12 @@
     height: auto;
     width: 35px;
 }
+
+.services-icon-container{
+    width: 90px;
+    height: auto;
+    svg{
+        width: auto;
+        height: auto;
+    }
+}
