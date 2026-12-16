@@ -1,56 +1,107 @@
-.azul-oscuro{
+.azul-oscuro {
     color: #191e47;
 }
-.azul-claro{
+
+.azul-claro {
     color: #4555d2;
 }
-.rosa{
+
+.rosa {
     color: #cc2a73;
 }
-.container-gris{
+
+.gris {
+    color: rgb(95, 95, 95);
+}
+.container-gris {
     background-color: #f9fafe;
     /* background-color: aqua; */
 }
 
-.container-logo{
-    width: 125px;
+.position-absolute{
+    width: 30vw;
     height: auto;
-    img{
+    img {
         width: 100%;
         height: auto;
     }
 }
-.btn{
+
+.container-logo {
+    width: 125px;
+    height: auto;
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.btn {
     border-radius: 30px;
 }
 
-.hero{
+.hero {
     height: auto;
 }
-.title{
+
+.title {
     font-size: 4rem;
-    span{
+
+    span {
         color: #4555d2;
     }
 }
-.hero-img-container{
+
+.hero-img-container {
     height: auto;
-    img{
+
+    img {
         height: auto;
         width: 100%;
     }
 }
 
-.bi-check-lg{
+.bi-check-lg {
     height: auto;
     width: 35px;
 }
 
-.services-icon-container{
+.services-icon-container {
     width: 90px;
     height: auto;
-    svg{
+
+    svg {
         width: auto;
         height: auto;
     }
+}
+
+.btn-rosa {
+    background-color: #cc2a73;
+    color: white;
+}
+
+.carousel-item {
+    height: 75vh;
+}
+
+.testimonial {
+    border-radius: 100%;
+}
+
+.carousel-control {
+    color: #cc2a73;
+    width: 40px;
+    height: auto;
+
+    svg {
+        width: 100%;
+        height: auto;
+    }
+}
+.separador{
+    height: 1px;
+    width: 100%;
+    background-color: rgb(186, 186, 186);
 }
