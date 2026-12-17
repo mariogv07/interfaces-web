@@ -1,0 +1,62 @@
+body{
+    background-color: #f2f2f2;
+}
+.g-col-3{
+    border: black solid 1px;
+    height: 200px;
+    width: 200px;
+}
+.col-4{
+    height: 100vh;
+}
+
+.nav-container{
+    background-color: #262a34;
+}
+.nav-link, .navbar-brand{
+    color: white;
+}
+.navbar-brand{
+    background-color: #0275db;
+}
+.contenedor-persona{
+    width: 50px;
+    height: auto;
+    img{
+        border-radius: 100%;
+        width: 100%;
+        height: auto;
+    }
+}
+.card-title{
+    font-size: medium;
+}
+.card-container{
+    width: 80%;
+}
+.stat-container{
+    background-color: white;
+    h5{
+        color: #51b97f;
+    }
+}
+.gris{
+    color: #919090;
+}
+.icon-button{
+    width: 20px;
+    height: auto;
+    svg{
+        width: 100%;
+        height: auto;
+    }
+}
+.h-fit{
+    height: fit-content;
+}
+.contenedores-padre{
+    height: 100vw;
+}
+.w-fit{
+    width: fit-content;
+}

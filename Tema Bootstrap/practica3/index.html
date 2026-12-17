@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container-fluid contenedores-padre p-0">
+        <div class="row m-0 justify-content-center justify-content-md-between gap-3 gap-lg-5 contenedores-padre">
+            <section class="col-12 col-md-3 col-lg-2 nav-container p-0">
+                <nav class="navbar d-md-none navbar-expand">
+                    <div class="container-fluid">
+                        <div class="navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav w-100 justify-content-around">
+                                <li class="nav-item">
+                                    <a class="nav-link fw-bold" aria-current="page" href="#">Inicio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link fw-bold" aria-current="page" href="#">Entradas</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link fw-bold" aria-current="page" href="#">Usuarios</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link fw-bold" aria-current="page" href="#">Configuración</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link fw-bold" aria-current="page" href="#">Salir</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <nav class="navbar p-0 d-none d-md-block">
+                    <div class="container-fluid d-flex flex-column align-items-start p-0">
+                        <a class="navbar-brand w-100 p-3 fw-light text-center d-none d-lg-block" href="#">Dashboard</a>
+                        <div class="navbar-collapse w-100" id="navbarText">
+                            <ul class="navbar-nav me-auto d-block mb-2 mb-lg-0 d-flex flex-column w-100">
+                                <li class="nav-item border-bottom p-2">
+                                    <a class="nav-link d-flex align-items-center gap-2" aria-current="page" href="#">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-house-door-fill d-none d-lg-block"
+                                            viewBox="0 0 16 16">
+                                            <path
+                                                d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5" />
+                                        </svg>
+                                        <p class="m-0">Inicio</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item border-bottom p-2">
+                                    <a class="nav-link d-flex align-items-center gap-2" aria-current="page" href="#">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-file-earmark-minus-fill d-none d-lg-block"
+                                            viewBox="0 0 16 16">
+                                            <path
+                                                d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0M9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1M6 8.5h4a.5.5 0 0 1 0 1H6a.5.5 0 0 1 0-1" />
+                                        </svg>
+                                        <p class="m-0">Entradas</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item border-bottom p-2">
+                                    <a class="nav-link d-flex align-items-center gap-2" aria-current="page" href="#">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-people-fill d-none d-lg-block"
+                                            viewBox="0 0 16 16">
+                                            <path
+                                                d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5" />
+                                        </svg>
+                                        <p class="m-0">Usuarios</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item border-bottom p-2">
+                                    <a class="nav-link d-flex align-items-center gap-2" aria-current="page" href="#">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-gear-fill d-none d-lg-block"
+                                            viewBox="0 0 16 16">
+                                            <path
+                                                d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z" />
+                                        </svg>
+                                        <p class="m-0">Configuración</p>
+                                    </a>
+                                </li>
+                                <li class="nav-item border-bottom p-2">
+                                    <a class="nav-link d-flex align-items-center gap-2" aria-current="page" href="#">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-box-arrow-right d-none d-lg-block"
+                                            viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z" />
+                                            <path fill-rule="evenodd"
+                                                d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z" />
+                                        </svg>
+                                        <p class="m-0">Salir</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </section>
+            <section class="col-11 col-md-7 col-lg-9 mt-4 justify-content-center">
+                <div class="row justify-content-between">
+                    <section class="col-12 col-lg-6 mt-md-4">
+                        <form>
+                            <fieldset class="d-flex flex-column">
+                                <legend class="fw-bold">Nueva Entrada</legend>
+                                <div class="mb-3">
+                                    <input type="text" id="disabledTextInput" class="form-control border-0"
+                                        placeholder="Título de la entrada">
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="10"
+                                        placeholder="Lorem ipsum, dolor sit amet consectetur adipisicing."></textarea>
+                                </div>
+                                <button class="btn btn-primary w-25 flex-end align-self-end"
+                                    type="submit">Enviar</button>
+                            </fieldset>
+                        </form>
+                    </section>
+                    <section class="col-12 col-lg-5 mt-4">
+                        <h4 class="row">Estadísticas</h4>
+                        <div class="row border-bottom">
+                            <div
+                                class="col d-flex flex-column text-center border p-3 justify-content-center p-4 gap-2 stat-container">
+                                <h5 class="fw-bold m-0">15,876</h5>
+                                <p class="fw-light m-0 gris">Visitas</p>
+                            </div>
+                            <div
+                                class="col d-flex flex-column text-center border p-3 justify-content-center p-4 gap-2 stat-container">
+                                <h5 class="fw-bold m-0">15,876</h5>
+                                <p class="fw-light m-0 gris">Visitas</p>
+                            </div>
+                            <div
+                                class="col d-flex flex-column text-center border p-3 justify-content-center p-4 gap-2 stat-container">
+                                <h5 class="fw-bold m-0">15,876</h5>
+                                <p class="fw-light m-0 gris">Visitas</p>
+                            </div>
+                        </div>
+                        <h4 class="row mt-5">Comentarios</h4>
+                        <div class="card mb-3 row">
+                            <div class="row g-0">
+                                <div class="col-md-4 contenedor-persona ms-2 mt-2">
+                                    <img src="img/persona1.jpg" class="img-fluid" alt="...">
+                                </div>
+                                <div class="col-md-8 card-container">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-normal"><a href=""
+                                                class="link-underline link-underline-opacity-0">Hond Doe</a></h5>
+                                        <h5 class="card-title fw-normal">en <a href=""
+                                                class="link-underline link-underline-opacity-0">Mi Primera Entrada</a>
+                                        </h5>
+                                        <p class="card-text">This is a wider card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                    </div>
+                                </div>
+                                <div class="row gap-3 mx-2 mb-3">
+                                    <button type="button" class="btn btn-success col-md-auto d-flex h-fit gap-2 justify-content-center">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-check" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z" />
+                                            </svg>
+                                        </div>
+                                        Success
+                                    </button>
+                                    <button type="button" class="btn btn-danger col-md-auto d-flex h-fit gap-2 justify-content-center">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-trash3-fill" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M11 1.5v1h3.5a.5.5 0 0 1 0 1h-.538l-.853 10.66A2 2 0 0 1 11.115 16h-6.23a2 2 0 0 1-1.994-1.84L2.038 3.5H1.5a.5.5 0 0 1 0-1H5v-1A1.5 1.5 0 0 1 6.5 0h3A1.5 1.5 0 0 1 11 1.5m-5 0v1h4v-1a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5M4.5 5.029l.5 8.5a.5.5 0 1 0 .998-.06l-.5-8.5a.5.5 0 1 0-.998.06m6.53-.528a.5.5 0 0 0-.528.47l-.5 8.5a.5.5 0 0 0 .998.058l.5-8.5a.5.5 0 0 0-.47-.528M8 4.5a.5.5 0 0 0-.5.5v8.5a.5.5 0 0 0 1 0V5a.5.5 0 0 0-.5-.5" />
+                                            </svg>
+                                        </div>
+                                        Danger
+                                    </button>
+                                    <button type="button" class="btn col-md-auto gris d-flex h-fit gap-2 justify-content-center"
+                                        data-bs-toggle="button">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-x-lg" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                                            </svg>
+                                        </div>
+                                        Bloquear
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3 row">
+                            <div class="row g-0">
+                                <div class="col-md-4 contenedor-persona ms-2 mt-2">
+                                    <img src="img/persona2.jpg" class="img-fluid" alt="...">
+                                </div>
+                                <div class="col-md-8 card-container">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-normal"><a href=""
+                                                class="link-underline link-underline-opacity-0">Hond Doe</a></h5>
+                                        <h5 class="card-title fw-normal">en <a href=""
+                                                class="link-underline link-underline-opacity-0">Mi Primera Entrada</a>
+                                        </h5>
+                                        <p class="card-text">This is a wider card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                    </div>
+                                </div>
+                                <div class="row gap-3 mx-2 mb-3">
+                                    <button type="button" class="btn btn-success col-md-auto d-flex h-fit gap-2 justify-content-center">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-check" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z" />
+                                            </svg>
+                                        </div>
+                                        Success
+                                    </button>
+                                    <button type="button" class="btn btn-danger col-md-auto d-flex h-fit gap-2 justify-content-center">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-trash3-fill" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M11 1.5v1h3.5a.5.5 0 0 1 0 1h-.538l-.853 10.66A2 2 0 0 1 11.115 16h-6.23a2 2 0 0 1-1.994-1.84L2.038 3.5H1.5a.5.5 0 0 1 0-1H5v-1A1.5 1.5 0 0 1 6.5 0h3A1.5 1.5 0 0 1 11 1.5m-5 0v1h4v-1a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5M4.5 5.029l.5 8.5a.5.5 0 1 0 .998-.06l-.5-8.5a.5.5 0 1 0-.998.06m6.53-.528a.5.5 0 0 0-.528.47l-.5 8.5a.5.5 0 0 0 .998.058l.5-8.5a.5.5 0 0 0-.47-.528M8 4.5a.5.5 0 0 0-.5.5v8.5a.5.5 0 0 0 1 0V5a.5.5 0 0 0-.5-.5" />
+                                            </svg>
+                                        </div>
+                                        Danger
+                                    </button>
+                                    <button type="button" class="btn col-md-auto gris d-flex h-fit gap-2 justify-content-center"
+                                        data-bs-toggle="button">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-x-lg" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                                            </svg>
+                                        </div>
+                                        Bloquear
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card mb-3 row">
+                            <div class="row g-0">
+                                <div class="col-md-4 contenedor-persona ms-2 mt-2">
+                                    <img src="img/persona3.jpg" class="img-fluid" alt="...">
+                                </div>
+                                <div class="col-md-8 card-container">
+                                    <div class="card-body">
+                                        <h5 class="card-title fw-normal"><a href=""
+                                                class="link-underline link-underline-opacity-0">Hond Doe</a></h5>
+                                        <h5 class="card-title fw-normal">en <a href=""
+                                                class="link-underline link-underline-opacity-0">Mi Primera Entrada</a>
+                                        </h5>
+                                        <p class="card-text">This is a wider card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                    </div>
+                                </div>
+                                <div class="row gap-3 mx-2 mb-3">
+                                    <button type="button" class="btn btn-success col-md-auto d-flex h-fit gap-2 justify-content-center">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-check" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z" />
+                                            </svg>
+                                        </div>
+                                        Success
+                                    </button>
+                                    <button type="button" class="btn btn-danger col-md-auto d-flex h-fit gap-2 justify-content-center">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-trash3-fill" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M11 1.5v1h3.5a.5.5 0 0 1 0 1h-.538l-.853 10.66A2 2 0 0 1 11.115 16h-6.23a2 2 0 0 1-1.994-1.84L2.038 3.5H1.5a.5.5 0 0 1 0-1H5v-1A1.5 1.5 0 0 1 6.5 0h3A1.5 1.5 0 0 1 11 1.5m-5 0v1h4v-1a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5M4.5 5.029l.5 8.5a.5.5 0 1 0 .998-.06l-.5-8.5a.5.5 0 1 0-.998.06m6.53-.528a.5.5 0 0 0-.528.47l-.5 8.5a.5.5 0 0 0 .998.058l.5-8.5a.5.5 0 0 0-.47-.528M8 4.5a.5.5 0 0 0-.5.5v8.5a.5.5 0 0 0 1 0V5a.5.5 0 0 0-.5-.5" />
+                                            </svg>
+                                        </div>
+                                        Danger
+                                    </button>
+                                    <button type="button" class="btn col-md-auto gris d-flex h-fit gap-2 justify-content-center"
+                                        data-bs-toggle="button">
+                                        <div class="icon-button">
+                                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                                                class="bi bi-x-lg" viewBox="0 0 16 16">
+                                                <path
+                                                    d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z" />
+                                            </svg>
+                                        </div>
+                                        Bloquear
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
